@@ -8,6 +8,5 @@
   <ItemGroup>
     <PackageReference Include="DevExpress.AspNetCore.Dashboard" Version="26.1.5" />
     <PackageReference Include="DevExpress.Blazor.Dashboard" Version="26.1.5" />
-    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.119" />
   </ItemGroup>
 </Project>
